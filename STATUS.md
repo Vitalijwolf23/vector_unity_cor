@@ -1,0 +1,8 @@
+# Live Uptime Pulse (`STATUS.md`)
+
+Automated 6-hour public probe results against `bot1..bot4.vectorunity.store`.
+Rolling window: latest **28** snapshots (~7 days).
+
+| Timestamp (UTC) | Bot 1 (`math/parse`) | Bot 2 (`security`) | Bot 3 (`dex`) | Bot 4 (`facts/i18n`) | Total Routes |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `2026-12-28 18:55 UTC` | ONLINE (402, 161ms) | ONLINE (402, 155ms) | ONLINE (402, 152ms) | ONLINE (402, 114ms) | 41 |

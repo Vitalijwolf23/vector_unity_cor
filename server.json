@@ -1,0 +1,26 @@
+{
+  "name": "vectorunity-x402-tools",
+  "title": "VectorUnity x402 Utility Endpoints",
+  "description": "Pay-per-request x402 v2 & MCP endpoints for math, table/doc parsing, static anomaly scan, DEX imbalance signals, and multilingual fact verification (Base & Polygon USDC).",
+  "website": "https://vectorunity.store",
+  "contact": "api@vectorunity.store",
+  "updated_utc": "2026-12-28T18:55:18Z",
+  "mcp_manifests": [
+    "https://bot1.vectorunity.store/mcp.json",
+    "https://bot2.vectorunity.store/mcp.json",
+    "https://bot3.vectorunity.store/mcp.json",
+    "https://bot4.vectorunity.store/mcp.json"
+  ],
+  "openapi_urls": [
+    "https://bot1.vectorunity.store/openapi.json",
+    "https://bot2.vectorunity.store/openapi.json",
+    "https://bot3.vectorunity.store/openapi.json",
+    "https://bot4.vectorunity.store/openapi.json"
+  ],
+  "demo_urls": [
+    "https://bot1.vectorunity.store/demo",
+    "https://bot2.vectorunity.store/demo",
+    "https://bot3.vectorunity.store/demo",
+    "https://bot4.vectorunity.store/demo"
+  ]
+}
