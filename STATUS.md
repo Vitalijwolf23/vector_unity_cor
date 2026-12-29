@@ -5,6 +5,7 @@ Rolling window: latest **28** snapshots (~7 days).
 
 | Timestamp (UTC) | Bot 1 (`math/parse`) | Bot 2 (`security`) | Bot 3 (`dex`) | Bot 4 (`facts/i18n`) | Total Routes |
 | :--- | :---: | :---: | :---: | :---: | :---: |
+| `2026-12-29 12:16 UTC` | ONLINE (402, 129ms) | ONLINE (402, 126ms) | ONLINE (402, 121ms) | ONLINE (402, 157ms) | 41 |
 | `2026-12-29 06:17 UTC` | ONLINE (402, 211ms) | ONLINE (402, 244ms) | ONLINE (402, 208ms) | ONLINE (402, 193ms) | 41 |
 | `2026-12-29 00:16 UTC` | ONLINE (402, 299ms) | ONLINE (402, 217ms) | ONLINE (402, 215ms) | ONLINE (402, 210ms) | 41 |
 | `2026-12-28 18:55 UTC` | ONLINE (402, 161ms) | ONLINE (402, 155ms) | ONLINE (402, 152ms) | ONLINE (402, 114ms) | 41 |
