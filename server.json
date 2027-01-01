@@ -4,7 +4,7 @@
   "description": "Pay-per-request x402 v2 & MCP endpoints for math, table/doc parsing, static anomaly scan, DEX imbalance signals, and multilingual fact verification (Base & Polygon USDC).",
   "website": "https://vectorunity.store",
   "contact": "api@vectorunity.store",
-  "updated_utc": "2027-01-01T06:15:03Z",
+  "updated_utc": "2027-01-01T12:15:17Z",
   "mcp_manifests": [
     "https://bot1.vectorunity.store/mcp.json",
     "https://bot2.vectorunity.store/mcp.json",
