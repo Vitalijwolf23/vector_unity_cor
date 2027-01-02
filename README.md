@@ -1,6 +1,6 @@
 # VectorUnity x402 v2 & MCP Utility Gateway
 
-> **Live Status:** `4/4 ONLINE` · **Active Routes:** `41` · **Last Verified:** `2027-01-02T06:16:25Z`  
+> **Live Status:** `4/4 ONLINE` · **Active Routes:** `41` · **Last Verified:** `2027-01-02T12:17:05Z`  
 > Zero API keys · Zero subscriptions · Pay-per-request in **USDC** on **Base** (`eip155:8453`) and **Polygon** (`eip155:137`) via **x402 v2/v1**
 
 This repository is the **live, auto-updated public catalog** for `vectorunity.store` utility endpoints built for developers and autonomous AI agents. Status checks, latency metrics, route counts, and pricing refresh automatically every **6 hours** ([see 7-day log](STATUS.md)).
@@ -11,10 +11,10 @@ This repository is the **live, auto-updated public catalog** for `vectorunity.st
 
 | Service | Status | Routes | Latency | Price (USDC) | Links |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **bot1** — Math, Table & Document Parsing | `ONLINE` | `11` | `241 ms` | `$0.01 – $0.50` | [Demo](https://bot1.vectorunity.store/demo) · [OpenAPI](https://bot1.vectorunity.store/openapi.json) · [MCP](https://bot1.vectorunity.store/mcp.json) |
-| **bot2** — Static Security & Anomaly Scanning | `ONLINE` | `10` | `219 ms` | `$0.01 – $0.50` | [Demo](https://bot2.vectorunity.store/demo) · [OpenAPI](https://bot2.vectorunity.store/openapi.json) · [MCP](https://bot2.vectorunity.store/mcp.json) |
-| **bot3** — DEX Liquidity Imbalance & Signals | `ONLINE` | `10` | `229 ms` | `$0.01 – $0.50` | [Demo](https://bot3.vectorunity.store/demo) · [OpenAPI](https://bot3.vectorunity.store/openapi.json) · [MCP](https://bot3.vectorunity.store/mcp.json) |
-| **bot4** — Multilingual Fact Verification & Translation | `ONLINE` | `10` | `126 ms` | `$0.01 – $0.50` | [Demo](https://bot4.vectorunity.store/demo) · [OpenAPI](https://bot4.vectorunity.store/openapi.json) · [MCP](https://bot4.vectorunity.store/mcp.json) |
+| **bot1** — Math, Table & Document Parsing | `ONLINE` | `11` | `267 ms` | `$0.01 – $0.50` | [Demo](https://bot1.vectorunity.store/demo) · [OpenAPI](https://bot1.vectorunity.store/openapi.json) · [MCP](https://bot1.vectorunity.store/mcp.json) |
+| **bot2** — Static Security & Anomaly Scanning | `ONLINE` | `10` | `209 ms` | `$0.01 – $0.50` | [Demo](https://bot2.vectorunity.store/demo) · [OpenAPI](https://bot2.vectorunity.store/openapi.json) · [MCP](https://bot2.vectorunity.store/mcp.json) |
+| **bot3** — DEX Liquidity Imbalance & Signals | `ONLINE` | `10` | `202 ms` | `$0.01 – $0.50` | [Demo](https://bot3.vectorunity.store/demo) · [OpenAPI](https://bot3.vectorunity.store/openapi.json) · [MCP](https://bot3.vectorunity.store/mcp.json) |
+| **bot4** — Multilingual Fact Verification & Translation | `ONLINE` | `10` | `222 ms` | `$0.01 – $0.50` | [Demo](https://bot4.vectorunity.store/demo) · [OpenAPI](https://bot4.vectorunity.store/openapi.json) · [MCP](https://bot4.vectorunity.store/mcp.json) |
 
 - **Settlement protocol:** x402 v2 & v1 (`exact`, settle-before-serve, `maxTimeoutSeconds: 180`)
 - **Facilitator:** `https://facilitator.payai.network`
